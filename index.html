@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+  <title>Escape the Starfall</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=EB+Garamond:ital@0;1&family=JetBrains+Mono:wght@600&display=swap" rel="stylesheet">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.4/p5.min.js"></script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="wrap"></div>
+<span class="prime">Aa<b>Aa</b><i>Aa</i></span>
+
+<!-- Game code, split by responsibility and loaded in dependency order.
+     p5.js runs in global mode, so every file shares one global scope
+     (no import/export) and the game still opens by double-clicking this file. -->
+<script src="js/config.js"></script>          <!-- constants, palette, game state -->
+<script src="js/audio.js"></script>            <!-- Web Audio sound effects -->
+<script src="js/helpers.js"></script>          <!-- shared drawing: sky, plaque, button, inventory -->
+<script src="js/screens.js"></script>          <!-- title & story -->
+<script src="js/gate.js"></script>             <!-- Stage 0: the sealed outer gate -->
+<script src="js/hall.js"></script>             <!-- the Entrance Hall hub + hidden-object hunt -->
+<script src="js/shards.js"></script>           <!-- shard reveal / collect -->
+<script src="js/room-observatory.js"></script> <!-- puzzle: trace the constellation -->
+<script src="js/room-library.js"></script>     <!-- puzzle: the cipher wheel -->
+<script src="js/room-conservatory.js"></script><!-- puzzle: pour the recipe -->
+<script src="js/room-clock.js"></script>       <!-- puzzle: set the clock -->
+<script src="js/study.js"></script>            <!-- puzzle: Vane's riddles -> the Keystone -->
+<script src="js/stargate.js"></script>         <!-- the final Constellation Gate -->
+<script src="js/win.js"></script>              <!-- victory screen -->
+<script src="js/fireworks.js"></script>        <!-- celebration + resetGame -->
+<script src="js/engine.js"></script>           <!-- p5 setup/draw/input dispatch -->
+</body>
+</html>

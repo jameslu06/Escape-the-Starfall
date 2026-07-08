@@ -1,0 +1,16 @@
+  html, body {
+    margin: 0; padding: 0; height: 100%;
+    background: #06070f;
+    overflow: hidden;
+    font-family: 'EB Garamond', serif;
+  }
+  #wrap {
+    position: fixed; inset: 0;
+    display: flex; align-items: center; justify-content: center;
+  }
+  canvas { display: block; box-shadow: 0 0 60px rgba(0,0,0,.8); }
+  /* Fonts must be ready before p5 draws text; a hidden priming node forces load */
+  .prime { position:absolute; opacity:0; pointer-events:none;
+    font-family:'Cinzel'; }
+  .prime b { font-family:'EB Garamond'; }
+  .prime i { font-family:'JetBrains Mono'; }
